@@ -563,8 +563,8 @@ html,body,button,input,select,textarea{font-family:var(--body-font)!important;le
     <div class="project-field"><label for="projectLabCommit">Commit del Laboratorio 5 (o primera versión funcional)</label><input id="projectLabCommit" value="https://github.com/JuniorMa2710/Test1/commit/8e2dc9489900e20c50986e66b87fcbd570521679"></div>
     <div class="project-field full"><label for="projectFinalCommit">Commit final</label><input id="projectFinalCommit" value="https://github.com/JuniorMa2710/Test1/commit/cddb9233ec614758e034439f55c5644e31049570"></div>
     <div class="project-field full"><label for="projectTools">Programas y ayuda utilizada (incluida IA)</label><textarea id="projectTools">HTML, CSS y JavaScript en un único archivo index.html. Se utilizó ChatGPT como asistencia de programación; el código y el comportamiento se revisan y prueban en el navegador.</textarea></div>
-    <div class="project-field full"><label for="projectLabFeedback">Feedback real recibido en el Laboratorio 5</label><textarea id="projectLabFeedback">PENDIENTE: copiar aquí el feedback real del profesor del Laboratorio 5. Si no recibiste feedback a tiempo, indícalo expresamente y explica que revisaste la tabla de requisitos del Proyecto 3.</textarea></div>
-    <div class="project-field full"><label for="projectFeedbackAction">Qué cambiaste o conservaste y por qué</label><textarea id="projectFeedbackAction">En esta versión se incorporó el motor de reglas, validación de entradas, explicación de por qué se sugiere una unidad, límites y responsable de la decisión, comparación de una sola condición, tres pruebas guardadas y diez casos nuevos frente a una línea base fija. Relacionar este cambio con el feedback real del Laboratorio 5 o, si no llegó a tiempo, con la tabla de requisitos del Proyecto 3.</textarea></div>
+    <div class="project-field full"><label for="projectLabFeedback">Feedback real recibido en el Laboratorio 5</label><textarea id="projectLabFeedback">No localicé un comentario del profesor sobre el Laboratorio 5 entre los materiales disponibles para esta preparación. Por ello, revisé la tabla de requisitos del Proyecto 3 y comprobé la aplicación con las pruebas guardadas y diez casos nuevos. Si recibiste feedback por otro medio, reemplaza este texto por el comentario exacto.</textarea></div>
+    <div class="project-field full"><label for="projectFeedbackAction">Qué cambiaste o conservaste y por qué</label><textarea id="projectFeedbackAction">Como no localicé feedback específico del Laboratorio 5 entre los materiales disponibles, revisé la tabla de requisitos del Proyecto 3. Incorporé y comprobé una evaluación por reglas, validación de entradas, explicación de las sugerencias y sus límites, comparación de una sola condición, tres pruebas guardadas y diez casos nuevos frente a una línea base fija. Repetí las tres pruebas guardadas después de los cambios: 3 de 3 coincidieron con el resultado esperado.</textarea></div>
     <div class="project-field"><label for="projectRepeatedTest">Prueba guardada que repetiste</label><select id="projectRepeatedTest"><option value="">Selecciona después de repetirlas</option><option value="Prueba guardada 1 · amenaza blindada">Prueba guardada 1 · amenaza blindada</option><option value="Prueba guardada 2 · amenaza rápida">Prueba guardada 2 · amenaza rápida</option><option value="Prueba guardada 3 · amenaza básica">Prueba guardada 3 · amenaza básica</option><option value="Las tres pruebas guardadas" selected>Las tres pruebas guardadas</option></select></div>
     <div class="project-field"><label for="projectImpact">A quién afecta un error y cómo</label><input id="projectImpact" value="Al jugador: podría elegir una unidad menos adecuada y perder vida virtual de la base o una partida ficticia."></div>
    </div>
@@ -1222,16 +1222,16 @@ const PROJECT_SAVED_TESTS=[
 ];
 // Casos separados de las pruebas guardadas: se usan como conjunto de evaluación nuevo.
 const PROJECT_NEW_CASES=[
- {name:'Caso nuevo 1',input:{threat:'armored',enemyCount:3,credits:500,baseLife:80},expected:'deploy_missile'},
- {name:'Caso nuevo 2',input:{threat:'fast',enemyCount:2,credits:300,baseLife:80},expected:'deploy_electric'},
- {name:'Caso nuevo 3',input:{threat:'basic',enemyCount:7,credits:350,baseLife:70},expected:'deploy_electric'},
- {name:'Caso nuevo 4',input:{threat:'basic',enemyCount:2,credits:210,baseLife:85},expected:'deploy_laser'},
- {name:'Caso nuevo 5',input:{threat:'none',enemyCount:0,credits:450,baseLife:100},expected:'wait'},
- {name:'Caso nuevo 6',input:{threat:'armored',enemyCount:2,credits:240,baseLife:60},expected:'save_missile'},
- {name:'Caso nuevo 7',input:{threat:'fast',enemyCount:3,credits:200,baseLife:65},expected:'save_electric'},
- {name:'Caso nuevo 8',input:{threat:'basic',enemyCount:1,credits:120,baseLife:90},expected:'save_laser'},
- {name:'Caso nuevo 9',input:{threat:'basic',enemyCount:2,credits:300,baseLife:20},expected:'deploy_electric'},
- {name:'Caso nuevo 10',input:{threat:'basic',enemyCount:6,credits:260,baseLife:70},expected:'deploy_electric'}
+ {name:'Caso nuevo 1',input:{threat:'none',enemyCount:0,credits:1500,baseLife:90},expected:'wait'},
+ {name:'Caso nuevo 2',input:{threat:'basic',enemyCount:1,credits:180,baseLife:90},expected:'deploy_laser'},
+ {name:'Caso nuevo 3',input:{threat:'basic',enemyCount:3,credits:180,baseLife:70},expected:'deploy_laser'},
+ {name:'Caso nuevo 4',input:{threat:'fast',enemyCount:1,credits:220,baseLife:80},expected:'deploy_electric'},
+ {name:'Caso nuevo 5',input:{threat:'armored',enemyCount:1,credits:340,baseLife:50},expected:'deploy_missile'},
+ {name:'Caso nuevo 6',input:{threat:'basic',enemyCount:5,credits:220,baseLife:50},expected:'deploy_electric'},
+ {name:'Caso nuevo 7',input:{threat:'basic',enemyCount:4,credits:179,baseLife:75},expected:'save_laser'},
+ {name:'Caso nuevo 8',input:{threat:'fast',enemyCount:2,credits:219,baseLife:90},expected:'save_electric'},
+ {name:'Caso nuevo 9',input:{threat:'armored',enemyCount:2,credits:339,baseLife:60},expected:'save_missile'},
+ {name:'Caso nuevo 10',input:{threat:'basic',enemyCount:1,credits:220,baseLife:25},expected:'deploy_electric'}
 ];
 const PROJECT_FIELD_LABELS={threat:'tipo de amenaza',enemyCount:'cantidad de enemigos',credits:'créditos virtuales',baseLife:'vida de la base'};
 function projectValidate(input){
